@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101c2c">
+    <meta name="description" content="A Christmas Bible or Tradition game for groups.">
+    <title>Bible or Tradition?</title>
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <main class="game">
+      <header class="header">
+        <p class="eyebrow">The Christmas story</p>
+        <h1>Bible <span>or</span> Tradition?</h1>
+      </header>
+
+      <p class="rules"><strong>Bible</strong> = stated in the text. <strong>Tradition</strong> = not stated; it may still be true.</p>
+
+      <section class="card" aria-labelledby="question" aria-live="polite">
+        <p class="progress" id="progress"></p>
+        <h2 class="question" id="question"></h2>
+        <div class="answer" id="answer" hidden>
+          <p class="answer-label" id="answer-label"></p>
+          <p class="explanation" id="explanation"></p>
+          <p class="reference" id="reference"></p>
+        </div>
+      </section>
+
+      <button class="action" id="action" type="button">Reveal answer</button>
+      <p class="hint" id="hint">Discuss as a group, then reveal the answer.</p>
+    </main>
+  </body>
+</html>
